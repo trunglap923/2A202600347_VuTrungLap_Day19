@@ -1,0 +1,13 @@
+neo4j
+openai
+pandas
+wikipedia
+chromadb
+sentence-transformers
+langchain
+langchain-openai
+jupyter
+matplotlib
+tqdm
+python-dotenv
+requests
