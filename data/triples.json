@@ -1,0 +1,1237 @@
+[
+  {
+    "subject": "Sam Altman",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Reid Hoffman",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Jessica Livingston",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Elon Musk",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Ilya Sutskever",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Peter Thiel",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "San Francisco"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "OpenAI Incorporated"
+  },
+  {
+    "subject": "OpenAI LP",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "SẢN_XUẤT",
+    "object": "ChatGPT"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "SẢN_XUẤT",
+    "object": "DALL-E"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon Web Services"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Infosys"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "YC Research"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Đại học Bang Arizona"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Apple Inc."
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "DeepMind Technologies"
+  },
+  {
+    "subject": "Google",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "DeepMind Technologies"
+  },
+  {
+    "subject": "DeepMind Technologies",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Google"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Anh"
+  },
+  {
+    "subject": "DeepMind",
+    "predicate": "SẢN_XUẤT",
+    "object": "AlphaGo"
+  },
+  {
+    "subject": "AlphaGo",
+    "predicate": "LÀ_CỦA",
+    "object": "DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Google"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "DeepMind Technologies"
+  },
+  {
+    "subject": "Bill Gates",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Paul Allen",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Steve Ballmer",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Satya Nadella",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Redmond, Washington"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Bellevue, Washington"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "IBM"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "SẢN_XUẤT",
+    "object": "MS-DOS"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "SẢN_XUẤT",
+    "object": "Microsoft Windows"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "SẢN_XUẤT",
+    "object": "Microsoft Office"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "SẢN_XUẤT",
+    "object": "Microsoft Surface"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "SẢN_XUẤT",
+    "object": "HoloLens"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "SẢN_XUẤT",
+    "object": "Azure"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "SẢN_XUẤT",
+    "object": "Visual Studio"
+  },
+  {
+    "subject": "Paul Allen",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Bill Gates",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "MITS"
+  },
+  {
+    "subject": "LinkedIn",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Danger Inc.",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Nokia",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Larry Page",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Google"
+  },
+  {
+    "subject": "Sergey Brin",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Google"
+  },
+  {
+    "subject": "Larry Page",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Google"
+  },
+  {
+    "subject": "Sergey Brin",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Google"
+  },
+  {
+    "subject": "Sundar Pichai",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "Google"
+  },
+  {
+    "subject": "Larry Page",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Alphabet"
+  },
+  {
+    "subject": "Google",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Alphabet"
+  },
+  {
+    "subject": "Google",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Mountain View, California"
+  },
+  {
+    "subject": "Google",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "các nhà sản xuất điện tử lớn"
+  },
+  {
+    "subject": "Google",
+    "predicate": "SẢN_XUẤT",
+    "object": "Google Pixel"
+  },
+  {
+    "subject": "Google",
+    "predicate": "SẢN_XUẤT",
+    "object": "Google Home"
+  },
+  {
+    "subject": "Google",
+    "predicate": "SẢN_XUẤT",
+    "object": "Google Wifi"
+  },
+  {
+    "subject": "Google",
+    "predicate": "SẢN_XUẤT",
+    "object": "Daydream-tai nghe thực tế ảo"
+  },
+  {
+    "subject": "Google",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Willow Garage"
+  },
+  {
+    "subject": "Steve Jobs",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Apple Inc."
+  },
+  {
+    "subject": "Steve Wozniak",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Apple Inc."
+  },
+  {
+    "subject": "Ronald Wayne",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Apple Inc."
+  },
+  {
+    "subject": "Steve Jobs",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "Apple Inc."
+  },
+  {
+    "subject": "Tim Cook",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "Apple Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Cupertino, California"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "iPhone"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "iPad"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "MacBook"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "Mac"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "iPod"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "Apple Watch"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "Apple TV"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "AirPods"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "AirPods Max"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "HomePod"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "macOS"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "iOS"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "iPadOS"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "watchOS"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "tvOS"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "iTunes"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "Safari"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "Shazam"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "iLife"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "SẢN_XUẤT",
+    "object": "iWork"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "NeXT"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Genius Bar"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "AppleCare"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Apple Pay"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Apple Pay Cash"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Apple Card"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Apple Computer, Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "25 quốc gia"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Công ty công nghệ lớn nhất thế giới"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Công ty giá trị nhất thế giới"
+  },
+  {
+    "subject": "Steve Wozniak",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Apple Inc."
+  },
+  {
+    "subject": "Ronald Wayne",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Apple Inc."
+  },
+  {
+    "subject": "Gil Amelio",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Apple Inc."
+  },
+  {
+    "subject": "Jony Ive",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Apple Inc."
+  },
+  {
+    "subject": "Mark Zuckerberg",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Meta Platforms"
+  },
+  {
+    "subject": "Mark Zuckerberg",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Facebook"
+  },
+  {
+    "subject": "Meta Platforms",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Menlo Park, California"
+  },
+  {
+    "subject": "Meta Platforms",
+    "predicate": "SẢN_XUẤT",
+    "object": "Instagram"
+  },
+  {
+    "subject": "Meta Platforms",
+    "predicate": "SẢN_XUẤT",
+    "object": "WhatsApp"
+  },
+  {
+    "subject": "Meta Platforms",
+    "predicate": "SẢN_XUẤT",
+    "object": "Oculus"
+  },
+  {
+    "subject": "Meta Platforms",
+    "predicate": "SẢN_XUẤT",
+    "object": "Facebook Messenger"
+  },
+  {
+    "subject": "Meta Platforms",
+    "predicate": "SẢN_XUẤT",
+    "object": "Threads"
+  },
+  {
+    "subject": "Meta Platforms",
+    "predicate": "SẢN_XUẤT",
+    "object": "Facebook Watch"
+  },
+  {
+    "subject": "Meta Platforms",
+    "predicate": "SẢN_XUẤT",
+    "object": "Facebook Portal"
+  },
+  {
+    "subject": "Meta Platforms",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Jio Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Meta Platforms"
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Facebook, Inc."
+  },
+  {
+    "subject": "Facebook",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "TheFacebook, Inc."
+  },
+  {
+    "subject": "Jeff Bezos",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Jeff Bezos",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Seattle"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Washington"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Mỹ"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Whole Foods Market"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "SẢN_XUẤT",
+    "object": "Kindle"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "SẢN_XUẤT",
+    "object": "Fire"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "SẢN_XUẤT",
+    "object": "Fire TV"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "SẢN_XUẤT",
+    "object": "Echo"
+  },
+  {
+    "subject": "Whole Foods Market",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Amazon Web Services",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Amazon Prime Video",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Amazon Music",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Audible",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Amazon Studios",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Kiva Systems",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Tập đoàn này",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Rosalind Brewer",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Jamie Gorelick",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Daniel P. Huttenlocher",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Judy McGrath",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Indra Nooyi",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Jon Rubinstein",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Thomas O. Ryder",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Patty Stonesifer",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Wendell P. Wekks",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Hoàng Nhân Huân",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "NVIDIA"
+  },
+  {
+    "subject": "Jensen Huang",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "NVIDIA"
+  },
+  {
+    "subject": "Jensen Huang",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "CoreWare"
+  },
+  {
+    "subject": "Jensen Huang",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "LSI Logic"
+  },
+  {
+    "subject": "Chris Malachowsky",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Sun Microsystems"
+  },
+  {
+    "subject": "Curtis Priem",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Sun Microsystems"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Santa Clara, California"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Chính phủ Việt Nam"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "SẢN_XUẤT",
+    "object": "GeForce"
+  },
+  {
+    "subject": "GeForce",
+    "predicate": "LÀ_CỦA",
+    "object": "NVIDIA"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "SẢN_XUẤT",
+    "object": "Quadro"
+  },
+  {
+    "subject": "Quadro",
+    "predicate": "LÀ_CỦA",
+    "object": "NVIDIA"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "SẢN_XUẤT",
+    "object": "Tegra"
+  },
+  {
+    "subject": "Tegra",
+    "predicate": "LÀ_CỦA",
+    "object": "NVIDIA"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "SẢN_XUẤT",
+    "object": "Tesla"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "LÀ_CỦA",
+    "object": "NVIDIA"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "SẢN_XUẤT",
+    "object": "nForce"
+  },
+  {
+    "subject": "nForce",
+    "predicate": "LÀ_CỦA",
+    "object": "NVIDIA"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Computing Tabulating Recording (CTR)"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "IBM"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Armonk, New York, Mỹ"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "LÀ_CON_CỦA",
+    "object": "Computing Tabulating Recording Corporation (CTR)"
+  },
+  {
+    "subject": "Ginni Rometty",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "IBM"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Câu lạc bộ Golf Quốc gia Augusta"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Giải Mỹ Mở rộng"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Giải Vô địch Wimbledon"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Giải Úc Mở rộng"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Giải Pháp mở rộng"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Thế vận hội"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Giải bóng bầu dục Quốc gia Mỹ (NFL)"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "SẢN_XUẤT",
+    "object": "phần cứng"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "SẢN_XUẤT",
+    "object": "phần mềm"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "SẢN_XUẤT",
+    "object": "dịch vụ máy chủ"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "SẢN_XUẤT",
+    "object": "tư vấn"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "SẢN_XUẤT",
+    "object": "máy lập bảng"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "International Business Machines"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Thành phố New York"
+  },
+  {
+    "subject": "IBM",
+    "predicate": "SẢN_XUẤT",
+    "object": "M1 Carbine"
+  },
+  {
+    "subject": "Gordon Moore",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Intel"
+  },
+  {
+    "subject": "Robert Noyce",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Intel"
+  },
+  {
+    "subject": "Arthur Rock",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Intel"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Santa Clara, California, Hoa Kỳ"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "California"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Fairchild Semiconductor"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "SẢN_XUẤT",
+    "object": "chip vi xử lý"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "SẢN_XUẤT",
+    "object": "bo mạch chủ"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "SẢN_XUẤT",
+    "object": "ổ nhớ flash"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "SẢN_XUẤT",
+    "object": "card mạng"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "SẢN_XUẤT",
+    "object": "các thiết bị máy tính khác"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Acer"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Lenovo"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "HP"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Dell"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "SẢN_XUẤT",
+    "object": "bộ nhớ SRAM"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "SẢN_XUẤT",
+    "object": "DRAM"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "SẢN_XUẤT",
+    "object": "chip đồ họa"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "SẢN_XUẤT",
+    "object": "bộ xử lý nhúng"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "SẢN_XUẤT",
+    "object": "các mạch tổ hợp"
+  },
+  {
+    "subject": "Intel",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "N/A"
+  },
+  {
+    "subject": "Lee Byung-chul",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Samsung Electronics"
+  },
+  {
+    "subject": "Kwon Oh-Hyun",
+    "predicate": "LÀ_CEO_CỦA",
+    "object": "Samsung Electronics"
+  },
+  {
+    "subject": "Samsung Electric Industries",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Samsung"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Suwon, Gyeonggi-do"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "SẢN_XUẤT",
+    "object": "màn hình"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "SẢN_XUẤT",
+    "object": "pin lithium-ion"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "SẢN_XUẤT",
+    "object": "bán dẫn"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "SẢN_XUẤT",
+    "object": "chip"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "SẢN_XUẤT",
+    "object": "bộ nhớ"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "SẢN_XUẤT",
+    "object": "Ram"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "SẢN_XUẤT",
+    "object": "đĩa cứng"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Apple"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "LG"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Sony"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "HTC"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Huawei"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Xiaomi"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Motorola"
+  },
+  {
+    "subject": "Samsung Electronics",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Nokia"
+  },
+  {
+    "subject": "Samsung",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Samsung Group"
+  },
+  {
+    "subject": "Samsung Electric Industries",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Samsung"
+  },
+  {
+    "subject": "Korea Semiconductor",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Samsung"
+  },
+  {
+    "subject": "Korea Telecommunications",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Samsung"
+  },
+  {
+    "subject": "Mã Hóa Đằng",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Tencent"
+  },
+  {
+    "subject": "Tencent",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Nam Sơn, Thâm Quyến, Quảng Đông, Trung Quốc"
+  },
+  {
+    "subject": "Tencent",
+    "predicate": "SẢN_XUẤT",
+    "object": "WeChat"
+  },
+  {
+    "subject": "Tencent",
+    "predicate": "SẢN_XUẤT",
+    "object": "Tencent QQ"
+  },
+  {
+    "subject": "Tencent",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "lĩnh vực kinh doanh máy nhắn tin"
+  },
+  {
+    "subject": "Tencent",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Trung Quốc"
+  },
+  {
+    "subject": "Tencent",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Tesla"
+  },
+  {
+    "subject": "Tencent",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Snap"
+  },
+  {
+    "subject": "Jack Ma",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Alibaba Group"
+  },
+  {
+    "subject": "Alibaba Group",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Hàng Châu"
+  },
+  {
+    "subject": "Alibaba.com",
+    "predicate": "LÀ_CỦA",
+    "object": "Alibaba Group"
+  },
+  {
+    "subject": "Taobao",
+    "predicate": "LÀ_CỦA",
+    "object": "Alibaba Group"
+  },
+  {
+    "subject": "Tmall",
+    "predicate": "LÀ_CỦA",
+    "object": "Alibaba Group"
+  },
+  {
+    "subject": "Alibaba Group",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Yahoo!"
+  },
+  {
+    "subject": "Alibaba Group",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Alibaba.com"
+  },
+  {
+    "subject": "Alibaba Group",
+    "predicate": "SẢN_XUẤT",
+    "object": "thương mại điện tử"
+  },
+  {
+    "subject": "Alibaba Group",
+    "predicate": "TỪNG_LÀM_VIỆC_TẠI",
+    "object": "Sở giao dịch chứng khoán New York"
+  },
+  {
+    "subject": "Lý Ngạn Hoành",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Baidu"
+  },
+  {
+    "subject": "Từ Dũng",
+    "predicate": "LÀ_NHÀ_SÁNG_LẬP_CỦA",
+    "object": "Baidu"
+  },
+  {
+    "subject": "Baidu",
+    "predicate": "CÓ_TRỤ_SỞ_TẠI",
+    "object": "Trung Quan Thôn, Bắc Kinh, Trung Quốc"
+  },
+  {
+    "subject": "Baidu",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Kỹ thuật mạng trực tuyến Bách Độ"
+  },
+  {
+    "subject": "Baidu",
+    "predicate": "SẢN_XUẤT",
+    "object": "Dịch vụ tìm kiếm dữ liệu trên mạng"
+  },
+  {
+    "subject": "Baidu",
+    "predicate": "HỢP_TÁC_VỚI",
+    "object": "Chính quyền Trung Quốc"
+  },
+  {
+    "subject": "Baidu",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Công ty Trung Quốc đầu tiên có tên trong chỉ số NASDAQ-100"
+  },
+  {
+    "subject": "Baidu",
+    "predicate": "LÀ_CÔNG_TY_CON_CỦA",
+    "object": "Partnership on AI"
+  }
+]

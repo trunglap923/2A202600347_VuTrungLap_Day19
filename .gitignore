@@ -3,10 +3,7 @@ neo4j/
 __pycache__/
 *.pyc
 chroma_db/
-tech_company_corpus.txt
 .ipynb_checkpoints/
 node_modules/
 dist/
 build/
-*.csv
-*.png

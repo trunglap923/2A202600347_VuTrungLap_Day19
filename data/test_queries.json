@@ -1,0 +1,24 @@
+{
+    "queries": [
+        "Người sáng lập OpenAI từng làm việc tại công ty nào trước đó và hiện tại công ty đó do ai lãnh đạo?",
+        "Công ty con của Alphabet chuyên về AI có trụ sở tại thành phố nào và thành phố đó thuộc quốc gia nào?",
+        "Mô hình GPT được tích hợp vào Bing của Microsoft, vậy Microsoft có quan hệ đầu tư như thế nào với chủ sở hữu của GPT?",
+        "Các cựu nhân viên của OpenAI đã thành lập công ty Anthropic, vậy sản phẩm chính của Anthropic là gì?",
+        "Nvidia cung cấp chip cho Google và Microsoft, vậy trụ sở của Nvidia nằm ở đâu?",
+        "Elon Musk đồng sáng lập OpenAI nhưng sau đó rời đi, hiện tại ông ấy lãnh đạo những công ty nào liên quan đến công nghệ?",
+        "FPT hợp tác với Nvidia, vậy sản phẩm AI tiêu biểu của FPT tại thị trường Việt Nam là gì?",
+        "DeepMind được mua lại bởi công ty nào và công ty mẹ của họ có những sản phẩm tìm kiếm gì?",
+        "Mô hình Llama là của Meta, vậy Meta còn sở hữu những mạng xã hội phổ biến nào khác?",
+        "Sam Altman là CEO của OpenAI, công ty này có trụ sở tại đâu và thuộc bang nào của Mỹ?",
+        "Nvidia cung cấp phần cứng cho các công ty AI, vậy doanh thu của Nvidia chủ yếu đến từ dòng sản phẩm nào?",
+        "Claude là đối thủ của ChatGPT, vậy Claude được phát triển bởi công ty nào và họ có trụ sở ở đâu?",
+        "Baidu là gã khổng lồ công nghệ của nước nào và họ có mô hình AI nào tương tự GPT?",
+        "Samsung Electronics sản xuất chip AI, vậy họ có trụ sở chính tại thành phố nào của Hàn Quốc?",
+        "Tencent và Alibaba là hai đối thủ công nghệ, họ cùng thuộc quốc gia nào?",
+        "Intel có cạnh tranh với Nvidia không và sản phẩm chính của Intel là gì?",
+        "Apple đã tích hợp AI vào Siri, vậy Apple có trụ sở tại đâu?",
+        "Amazon Web Services (AWS) cung cấp hạ tầng cho AI, vậy công ty mẹ của AWS là ai?",
+        "Mark Zuckerberg có liên quan gì đến mô hình Llama và công ty Meta?",
+        "Tại sao GraphRAG lại hiệu quả hơn Flat RAG trong việc kết nối thông tin về các nhà sáng lập và công ty cũ của họ?"
+    ]
+}
